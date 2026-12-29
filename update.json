@@ -1,6 +1,6 @@
 {
   "TrustCache": true,
-  "TotalSize": 121630965,
+  "TotalSize": 121594564,
   "Files": [
     {
       "Path": "Inmortal_client.exe",
@@ -626,11 +626,6 @@
       "Path": "resources/client_strings.json",
       "Checksum": "464zXUT2eCg=",
       "Size": 38762
-    },
-    {
-      "Path": "resources/client_stringsdef.json",
-      "Checksum": "yJTfW8eY7PM=",
-      "Size": 36401
     },
     {
       "Path": "resources/credits.json",
@@ -4404,7 +4399,7 @@
     },
     {
       "Path": "resources/gui/layouts/game/QuestOfferWindow.json",
-      "Checksum": "/tnPoQ7WFyQ=",
+      "Checksum": "AsCqItfrolY=",
       "Size": 21614
     },
     {
