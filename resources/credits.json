@@ -1,0 +1,415 @@
+{
+  "Lines": [
+    {
+      "Text": "Immortal Tower",
+      "Font": "sourcesansproblack",
+      "Size": 26,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 123,
+        "B": 41
+      }
+    },
+    {
+      "Text": "Crónicas de la Ciudadela",
+      "Font": "sourcesansproblack",
+      "Size": 14,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 230,
+        "G": 57,
+        "B": 70
+      }
+    },
+    {
+      "Text": "https://torneo-kv.vercel.app/",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 0,
+        "G": 229,
+        "B": 255
+      }
+    },
+    {
+      "Text": "Copyright 2027 (C) VolatileKV S.a",
+      "Font": "sourcesanspro",
+      "Size": 10,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 0,
+        "G": 229,
+        "B": 255
+      }
+    },
+    {
+      "Text": "",
+      "Font": "sourcesansproblack",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "..:: DIRECCIÓN Y DESARROLLO ::..",
+      "Font": "sourcesansproblack",
+      "Size": 16,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 133,
+        "B": 179
+      }
+    },
+    {
+      "Text": "Idea Original, Programación y Diseño de Sistemas",
+      "Font": "sourcesansproblack",
+      "Size": 14,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "Kamus (KamusElReal)",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "",
+      "Font": "sourcesansproblack",
+      "Size": 10,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "Balance, Eventos y Arquitectura del Torneo",
+      "Font": "sourcesansproblack",
+      "Size": 14,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "Kamus (KamusElReal)",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "Panda (TheKingPanda)",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "",
+      "Font": "sourcesansproblack",
+      "Size": 10,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "..:: MOTOR Y TECNOLOGÍA ::..",
+      "Font": "sourcesansproblack",
+      "Size": 16,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 133,
+        "B": 179
+      }
+    },
+    {
+      "Text": "Desarrollado con:",
+      "Font": "sourcesansproblack",
+      "Size": 14,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "Intersect Engine (Ascencion Game Dev)",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "",
+      "Font": "sourcesansproblack",
+      "Size": 10,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "..:: ARTE, MÚSICA Y RECURSOS ::..",
+      "Font": "sourcesansproblack",
+      "Size": 16,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 133,
+        "B": 179
+      }
+    },
+    {
+      "Text": "Sprites, Tilesets y Efectos Visuales:",
+      "Font": "sourcesansproblack",
+      "Size": 14,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "Kamus (KamusElReal) [Sprites/Tilesets/Efectos Visuales/GUI/ y más]",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "Ascencion Game Dev [Tilesets]",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "Cordell Carrier (Murdoc) [Tilesets]",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "George Bailey (George) [Original tilesets]",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "Jon Collier (Zetasis) [Tilesets]",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "Música y Efectos de Sonido:",
+      "Font": "sourcesansproblack",
+      "Size": 14,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "Kamus (KamusElReal) [OST/BGM/SFX]",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": null
+    },
+    {
+      "Text": "..:: COMUNIDAD Y TESTEO ::..",
+      "Font": "sourcesansproblack",
+      "Size": 16,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 133,
+        "B": 179
+      }
+    },
+    {
+      "Text": "Alpha Testers:",
+      "Font": "sourcesansproblack",
+      "Size": 14,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 92,
+        "G": 107,
+        "B": 192
+      }
+    },
+    {
+      "Text": "Panda (TheKingPanda) / Kamus (KamusTheReal) / Noblexlol / iesquen (aNiSdeuS) / ",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 255,
+        "B": 255
+      }
+    },
+    {
+      "Text": "",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 255,
+        "B": 255
+      }
+    },
+    {
+      "Text": "Participantes del torneo:",
+      "Font": "sourcesansproblack",
+      "Size": 14,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 92,
+        "G": 107,
+        "B": 192
+      }
+    },
+    {
+      "Text": "Akira / aNiSdeuS / Enzo / Hikaari / Lyonby06 / MaridoDeKamus / Noblex07 / Piscu / Zeus /  愛Roly",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 255,
+        "B": 255
+      }
+    },
+    {
+      "Text": "",
+      "Font": "sourcesansproblack",
+      "Size": 14,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 133,
+        "B": 179
+      }
+    },
+    {
+      "Text": "Moderación, Soporte y casters:",
+      "Font": "sourcesansproblack",
+      "Size": 14,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 76,
+        "G": 141,
+        "B": 255
+      }
+    },
+    {
+      "Text": "Panda (TheKingPanda) / Kamus (KamusTheReal) / Pipo (pipokuer1)",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 255,
+        "B": 255
+      }
+    },
+    {
+      "Text": "",
+      "Font": "sourcesanspro",
+      "Size": 12,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 255,
+        "B": 255
+      }
+    },
+    {
+      "Text": "..:: AGRADECIMIENTOS ESPECIALES ::..",
+      "Font": "sourcesansproblack",
+      "Size": 16,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 224,
+        "G": 64,
+        "B": 251
+      }
+    },
+    {
+      "Text": "A toda la comunidad de Immortal, a los que bancan los streams en Twitch y Kick, y a cada jugador que se animó a entrar a la torre, a nuestra comunidad y a apoyarme desde el día uno. ",
+      "Font": "sourcesanspro",
+      "Size": 10,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 243,
+        "B": 214
+      }
+    },
+    {
+      "Text": "",
+      "Font": "sourcesanspro",
+      "Size": 10,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 243,
+        "B": 214
+      }
+    },
+    {
+      "Text": "© 2019 - 2027 Inmortal Tower | KamusElReal",
+      "Font": "sourcesanspro",
+      "Size": 10,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 243,
+        "B": 214
+      }
+    },
+    {
+      "Text": " ¡Gracias por jugar!",
+      "Font": "sourcesanspro",
+      "Size": 10,
+      "Alignment": "center",
+      "TextColor": {
+        "A": 255,
+        "R": 255,
+        "G": 243,
+        "B": 214
+      }
+    }
+  ]
+}
