@@ -1,6 +1,6 @@
 {
   "TrustCache": true,
-  "TotalSize": 121594564,
+  "TotalSize": 126351184,
   "Files": [
     {
       "Path": "Inmortal_client.exe",
@@ -13,9 +13,19 @@
       "Size": 1782784
     },
     {
+      "Path": "resources/animations/acorde_de_silencio.png",
+      "Checksum": "VOtBUsoycac=",
+      "Size": 3919
+    },
+    {
       "Path": "resources/animations/aura_atrapado_snare.png",
       "Checksum": "QGql73zzCZU=",
       "Size": 2618
+    },
+    {
+      "Path": "resources/animations/aura_campana_invuln.png",
+      "Checksum": "vrfjyG3hghE=",
+      "Size": 3114
     },
     {
       "Path": "resources/animations/aura_campeon_1v1.png",
@@ -129,8 +139,8 @@
     },
     {
       "Path": "resources/animations/aura_veneno_dot.png",
-      "Checksum": "CRfSQOEChXk=",
-      "Size": 2391
+      "Checksum": "edSY9GQwm9g=",
+      "Size": 2146
     },
     {
       "Path": "resources/animations/bala_pesada.png",
@@ -178,6 +188,11 @@
       "Size": 5399
     },
     {
+      "Path": "resources/animations/carga_del_duelista.png",
+      "Checksum": "CzZIDyEjMxA=",
+      "Size": 2724
+    },
+    {
       "Path": "resources/animations/casteo_arcano.png",
       "Checksum": "BGBbTv54Qcs=",
       "Size": 7127
@@ -213,9 +228,24 @@
       "Size": 4652
     },
     {
+      "Path": "resources/animations/castigo_divino.png",
+      "Checksum": "D7VAAnd1WrU=",
+      "Size": 2927
+    },
+    {
       "Path": "resources/animations/corte_hemorragico.png",
       "Checksum": "faGKk8Hk20Y=",
       "Size": 2535
+    },
+    {
+      "Path": "resources/animations/corte_relampago.png",
+      "Checksum": "jaIc2ojgz84=",
+      "Size": 4111
+    },
+    {
+      "Path": "resources/animations/corte_repulsor.png",
+      "Checksum": "/Vud3fb31j4=",
+      "Size": 3183
     },
     {
       "Path": "resources/animations/destello_cegador.png",
@@ -283,9 +313,19 @@
       "Size": 2854
     },
     {
+      "Path": "resources/animations/explosion_coagulada.png",
+      "Checksum": "JHfl/sYSh1A=",
+      "Size": 4457
+    },
+    {
       "Path": "resources/animations/explosion_espiral.png",
       "Checksum": "po26EOkPwE0=",
       "Size": 5222
+    },
+    {
+      "Path": "resources/animations/extasis_transform.png",
+      "Checksum": "iwLMr+1RDPc=",
+      "Size": 2893
     },
     {
       "Path": "resources/animations/fireworksA_1.png",
@@ -301,6 +341,11 @@
       "Path": "resources/animations/fireworksB_1.png",
       "Checksum": "A2DwPEIhpr0=",
       "Size": 11716
+    },
+    {
+      "Path": "resources/animations/flecha_cegadora.png",
+      "Checksum": "BjIkQdR39tc=",
+      "Size": 4793
     },
     {
       "Path": "resources/animations/flecha_precisa.png",
@@ -321,6 +366,16 @@
       "Path": "resources/animations/foco_destructivo.png",
       "Checksum": "g5xuRssKAj4=",
       "Size": 4937
+    },
+    {
+      "Path": "resources/animations/fx_eliminacion_reto.png",
+      "Checksum": "NETND+cMXCg=",
+      "Size": 4239
+    },
+    {
+      "Path": "resources/animations/fx_ronda_inicio.png",
+      "Checksum": "9G+NxxGpcRQ=",
+      "Size": 3078
     },
     {
       "Path": "resources/animations/golpe_contundente.png",
@@ -373,6 +428,16 @@
       "Size": 26193
     },
     {
+      "Path": "resources/animations/hongo_de_esporas_explosion.png",
+      "Checksum": "ewR0es77gF0=",
+      "Size": 4430
+    },
+    {
+      "Path": "resources/animations/hongo_de_esporas_trap.png",
+      "Checksum": "C+TOGFcL7Sk=",
+      "Size": 2334
+    },
+    {
       "Path": "resources/animations/impacto_bala_basica.png",
       "Checksum": "zQibIBlUU6k=",
       "Size": 2164
@@ -396,6 +461,11 @@
       "Path": "resources/animations/impacto_orbe_vida.png",
       "Checksum": "7wAu7sK+WJM=",
       "Size": 3063
+    },
+    {
+      "Path": "resources/animations/imposicion_de_manos.png",
+      "Checksum": "pRa2br1dsOM=",
+      "Size": 2812
     },
     {
       "Path": "resources/animations/juicio_sagrado.png",
@@ -428,6 +498,11 @@
       "Size": 3933
     },
     {
+      "Path": "resources/animations/marca_del_silencio.png",
+      "Checksum": "ukR2ScM54Go=",
+      "Size": 3510
+    },
+    {
       "Path": "resources/animations/meteoro.png",
       "Checksum": "5kAFGwE0avA=",
       "Size": 5203
@@ -453,6 +528,16 @@
       "Size": 794
     },
     {
+      "Path": "resources/animations/nova_de_escarcha.png",
+      "Checksum": "+x35LEpY+5k=",
+      "Size": 3602
+    },
+    {
+      "Path": "resources/animations/nube_corrosiva.png",
+      "Checksum": "vCT5S/u+G6c=",
+      "Size": 3677
+    },
+    {
       "Path": "resources/animations/ola_de_regeneracion.png",
       "Checksum": "ChXlci3g2bM=",
       "Size": 2676
@@ -476,6 +561,11 @@
       "Path": "resources/animations/pantalla_sponsors.png",
       "Checksum": "OCIApz6iwwA=",
       "Size": 32656
+    },
+    {
+      "Path": "resources/animations/parpadeo_runico.png",
+      "Checksum": "Wv5Qeuv1Guk=",
+      "Size": 3612
     },
     {
       "Path": "resources/animations/paso_del_viento.png",
@@ -543,6 +633,46 @@
       "Size": 451
     },
     {
+      "Path": "resources/animations/pry_cuchilla_hilo.png",
+      "Checksum": "lJ4JyDWUXpo=",
+      "Size": 1395
+    },
+    {
+      "Path": "resources/animations/pry_dardo_toxico.png",
+      "Checksum": "GCOdzp1GaC0=",
+      "Size": 1216
+    },
+    {
+      "Path": "resources/animations/pry_eco_sonico.png",
+      "Checksum": "dWHcJU0dUi4=",
+      "Size": 1232
+    },
+    {
+      "Path": "resources/animations/pry_flecha_cegadora.png",
+      "Checksum": "7MXgNEh+1to=",
+      "Size": 1307
+    },
+    {
+      "Path": "resources/animations/pry_gota_carmesi.png",
+      "Checksum": "3SDDrzrjy1s=",
+      "Size": 1387
+    },
+    {
+      "Path": "resources/animations/pry_hilo_gancho.png",
+      "Checksum": "2HkJyss5huA=",
+      "Size": 819
+    },
+    {
+      "Path": "resources/animations/pry_lanza_hematica.png",
+      "Checksum": "sS8hNte7ZNQ=",
+      "Size": 1219
+    },
+    {
+      "Path": "resources/animations/pry_onda_bronce.png",
+      "Checksum": "HzxGLP3OxyE=",
+      "Size": 1154
+    },
+    {
       "Path": "resources/animations/recarga_rapida.png",
       "Checksum": "XAt2jHxVFWg=",
       "Size": 5266
@@ -568,9 +698,19 @@
       "Size": 3897
     },
     {
+      "Path": "resources/animations/salto_del_eco.png",
+      "Checksum": "Zal7nH14cUI=",
+      "Size": 2748
+    },
+    {
       "Path": "resources/animations/shuriken.png",
       "Checksum": "CUg4F46rXG8=",
       "Size": 4592
+    },
+    {
+      "Path": "resources/animations/sifon_vital.png",
+      "Checksum": "5CdIAR1RIwI=",
+      "Size": 3455
     },
     {
       "Path": "resources/animations/sobrecarga_arcana.png",
@@ -593,6 +733,21 @@
       "Size": 18232
     },
     {
+      "Path": "resources/animations/tanido_sismico.png",
+      "Checksum": "MFBFevR3/cs=",
+      "Size": 2923
+    },
+    {
+      "Path": "resources/animations/telar_del_destino.png",
+      "Checksum": "A9JMBT2Zcsk=",
+      "Size": 5217
+    },
+    {
+      "Path": "resources/animations/titere_forzado_taunt.png",
+      "Checksum": "YUvN0lqfHIw=",
+      "Size": 2056
+    },
+    {
       "Path": "resources/animations/torbellino.png",
       "Checksum": "hidmBaGjZ9c=",
       "Size": 3587
@@ -601,6 +756,11 @@
       "Path": "resources/animations/trampa_de_cepo.png",
       "Checksum": "eNhqObCMuqM=",
       "Size": 1582
+    },
+    {
+      "Path": "resources/animations/voltereta_tactica.png",
+      "Checksum": "4TrZXYLS1NM=",
+      "Size": 3137
     },
     {
       "Path": "resources/animations/weather1.png",
@@ -871,6 +1031,186 @@
       "Path": "resources/entities/Administrador_Mujer_Pelo3_weapon.png",
       "Checksum": "gRWoIAkdQns=",
       "Size": 3656
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo1.png",
+      "Checksum": "zcJO8VwFlXA=",
+      "Size": 2986
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo1_attack.png",
+      "Checksum": "nP/4dwkc0os=",
+      "Size": 2927
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo1_cast.png",
+      "Checksum": "6rdO3AQ7j2s=",
+      "Size": 3718
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo1_idle.png",
+      "Checksum": "73/lw71WVtg=",
+      "Size": 2940
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo1_shoot.png",
+      "Checksum": "SDBV2majwFg=",
+      "Size": 3251
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo1_weapon.png",
+      "Checksum": "CY+jhPGPhB0=",
+      "Size": 3410
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo2.png",
+      "Checksum": "Ip29wpnkuH8=",
+      "Size": 3221
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo2_attack.png",
+      "Checksum": "wTB0AFhtbwE=",
+      "Size": 3193
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo2_cast.png",
+      "Checksum": "84VbuBD/MLQ=",
+      "Size": 4059
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo2_idle.png",
+      "Checksum": "g/iqh+m1fu8=",
+      "Size": 3278
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo2_shoot.png",
+      "Checksum": "A3UQHjwLebo=",
+      "Size": 3545
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo2_weapon.png",
+      "Checksum": "GuY8Gqq7WSQ=",
+      "Size": 3709
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo3.png",
+      "Checksum": "hiHyGtmRTmk=",
+      "Size": 2816
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo3_attack.png",
+      "Checksum": "NPxjR5lrs/g=",
+      "Size": 2749
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo3_cast.png",
+      "Checksum": "8pCsgh3nzdE=",
+      "Size": 3489
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo3_idle.png",
+      "Checksum": "+r4AjCqp3NA=",
+      "Size": 2757
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo3_shoot.png",
+      "Checksum": "bO8LiikTI7k=",
+      "Size": 3064
+    },
+    {
+      "Path": "resources/entities/Alquimista_Hombre_Pelo3_weapon.png",
+      "Checksum": "z8CO0R31eFI=",
+      "Size": 3184
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo1.png",
+      "Checksum": "TopAkpTJqSc=",
+      "Size": 2866
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo1_attack.png",
+      "Checksum": "EC/+eRNB7QM=",
+      "Size": 2751
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo1_cast.png",
+      "Checksum": "8gyPRPl9k1U=",
+      "Size": 3649
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo1_idle.png",
+      "Checksum": "3H4b5GQiG9Y=",
+      "Size": 2858
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo1_shoot.png",
+      "Checksum": "gLQneWqvUM4=",
+      "Size": 3037
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo1_weapon.png",
+      "Checksum": "hzhFwrTCImQ=",
+      "Size": 3222
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo2.png",
+      "Checksum": "F+uuIOwlNAk=",
+      "Size": 3004
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo2_attack.png",
+      "Checksum": "oWrTlpsDgjE=",
+      "Size": 2962
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo2_cast.png",
+      "Checksum": "j+B6uvr9ClA=",
+      "Size": 3728
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo2_idle.png",
+      "Checksum": "x+rxz/sEtG8=",
+      "Size": 2952
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo2_shoot.png",
+      "Checksum": "QztfDUFZ8fA=",
+      "Size": 3257
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo2_weapon.png",
+      "Checksum": "LByeVvl1fz0=",
+      "Size": 3447
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo3.png",
+      "Checksum": "Rdu3L4BAHqs=",
+      "Size": 2934
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo3_attack.png",
+      "Checksum": "l3Bji7HPcxE=",
+      "Size": 2879
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo3_cast.png",
+      "Checksum": "crqQroJmQiY=",
+      "Size": 3628
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo3_idle.png",
+      "Checksum": "6H4ixjUsceQ=",
+      "Size": 2883
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo3_shoot.png",
+      "Checksum": "NeduDoQtuM0=",
+      "Size": 3183
+    },
+    {
+      "Path": "resources/entities/Alquimista_Mujer_Pelo3_weapon.png",
+      "Checksum": "wrAplou3zdU=",
+      "Size": 3341
     },
     {
       "Path": "resources/entities/Arquero_Hombre_Pelo1.png",
@@ -1231,6 +1571,36 @@
       "Path": "resources/entities/Asesino_Mujer_Pelo3_weapon.png",
       "Checksum": "Zw13wM6ht0U=",
       "Size": 3391
+    },
+    {
+      "Path": "resources/entities/Avatar_Carmesi.png",
+      "Checksum": "Z9XDYzoxb60=",
+      "Size": 4444
+    },
+    {
+      "Path": "resources/entities/Avatar_Carmesi_attack.png",
+      "Checksum": "IR/9z7Lhjdo=",
+      "Size": 4506
+    },
+    {
+      "Path": "resources/entities/Avatar_Carmesi_cast.png",
+      "Checksum": "ywQvorNrSDs=",
+      "Size": 4536
+    },
+    {
+      "Path": "resources/entities/Avatar_Carmesi_idle.png",
+      "Checksum": "Z9XDYzoxb60=",
+      "Size": 4444
+    },
+    {
+      "Path": "resources/entities/Avatar_Carmesi_shoot.png",
+      "Checksum": "Z9XDYzoxb60=",
+      "Size": 4444
+    },
+    {
+      "Path": "resources/entities/Avatar_Carmesi_weapon.png",
+      "Checksum": "IR/9z7Lhjdo=",
+      "Size": 4506
     },
     {
       "Path": "resources/entities/Buffer_Hombre_Pelo1.png",
@@ -2333,6 +2703,186 @@
       "Size": 3664
     },
     {
+      "Path": "resources/entities/Monje_Hombre_Pelo1.png",
+      "Checksum": "ZkmiOUGfh2U=",
+      "Size": 2817
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo1_attack.png",
+      "Checksum": "e8rUP9YVEMQ=",
+      "Size": 2716
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo1_cast.png",
+      "Checksum": "bwanpBfyFJo=",
+      "Size": 3540
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo1_idle.png",
+      "Checksum": "gK5K3+UJdTw=",
+      "Size": 2701
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo1_shoot.png",
+      "Checksum": "67cNMT+mTB0=",
+      "Size": 3085
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo1_weapon.png",
+      "Checksum": "PE/wOuCH7Ak=",
+      "Size": 3216
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo2.png",
+      "Checksum": "KdD7anjT8/8=",
+      "Size": 3090
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo2_attack.png",
+      "Checksum": "qqoeEjbopxY=",
+      "Size": 3012
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo2_cast.png",
+      "Checksum": "ynzYrgUe530=",
+      "Size": 3863
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo2_idle.png",
+      "Checksum": "mc6tsIaq5sA=",
+      "Size": 3047
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo2_shoot.png",
+      "Checksum": "rJKGj6+WEqw=",
+      "Size": 3363
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo2_weapon.png",
+      "Checksum": "z+6U4vjjTV0=",
+      "Size": 3561
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo3.png",
+      "Checksum": "31Hg3hucTaI=",
+      "Size": 3209
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo3_attack.png",
+      "Checksum": "t3RW7rQbKg4=",
+      "Size": 3060
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo3_cast.png",
+      "Checksum": "A2j+jsz/pL8=",
+      "Size": 3970
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo3_idle.png",
+      "Checksum": "j+Yovh9Xcmg=",
+      "Size": 3214
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo3_shoot.png",
+      "Checksum": "pI/g2iLzbxU=",
+      "Size": 3451
+    },
+    {
+      "Path": "resources/entities/Monje_Hombre_Pelo3_weapon.png",
+      "Checksum": "SQVo/yF3mlw=",
+      "Size": 3654
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo1.png",
+      "Checksum": "9JKVc5Puj/Q=",
+      "Size": 3023
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo1_attack.png",
+      "Checksum": "c0tPSlq6qjM=",
+      "Size": 2892
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo1_cast.png",
+      "Checksum": "G5w980E4Gjw=",
+      "Size": 3818
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo1_idle.png",
+      "Checksum": "D7UU1BLWw3U=",
+      "Size": 3029
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo1_shoot.png",
+      "Checksum": "u1Hb/eFdZrg=",
+      "Size": 3277
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo1_weapon.png",
+      "Checksum": "Yd6grOxRBhY=",
+      "Size": 3474
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo2.png",
+      "Checksum": "nagO6NZzvMA=",
+      "Size": 3129
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo2_attack.png",
+      "Checksum": "2se4iZ0ncoc=",
+      "Size": 3116
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo2_cast.png",
+      "Checksum": "7P+CuNAI24k=",
+      "Size": 4012
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo2_idle.png",
+      "Checksum": "MFQBnpKWMgc=",
+      "Size": 3219
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo2_shoot.png",
+      "Checksum": "jY7nG6UlSvw=",
+      "Size": 3502
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo2_weapon.png",
+      "Checksum": "gnvwdplcb/g=",
+      "Size": 3691
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo3.png",
+      "Checksum": "y8w3HkQjnec=",
+      "Size": 3219
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo3_attack.png",
+      "Checksum": "/OSU9iAi1vU=",
+      "Size": 3077
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo3_cast.png",
+      "Checksum": "N7UuDa6UFlc=",
+      "Size": 4076
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo3_idle.png",
+      "Checksum": "2tXsKPNnXXM=",
+      "Size": 3190
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo3_shoot.png",
+      "Checksum": "xl1DCMz7ChI=",
+      "Size": 3429
+    },
+    {
+      "Path": "resources/entities/Monje_Mujer_Pelo3_weapon.png",
+      "Checksum": "jVctogSRL/0=",
+      "Size": 3621
+    },
+    {
       "Path": "resources/entities/Ninja_Hombre_Pelo1.png",
       "Checksum": "wTj3ShCzDbw=",
       "Size": 3103
@@ -2953,6 +3503,366 @@
       "Size": 3449
     },
     {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo1.png",
+      "Checksum": "Ad53tpF1CH0=",
+      "Size": 3473
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo1_attack.png",
+      "Checksum": "tpbyt9r0CY8=",
+      "Size": 3430
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo1_cast.png",
+      "Checksum": "zkCBsa9XqLw=",
+      "Size": 4076
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo1_idle.png",
+      "Checksum": "IYXTQnS7Tdg=",
+      "Size": 3354
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo1_shoot.png",
+      "Checksum": "x32thvoCAhE=",
+      "Size": 3682
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo1_weapon.png",
+      "Checksum": "FEKPv+IUkfM=",
+      "Size": 3948
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo2.png",
+      "Checksum": "Gm6PAQejKIU=",
+      "Size": 3642
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo2_attack.png",
+      "Checksum": "inkKk5yMRho=",
+      "Size": 3630
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo2_cast.png",
+      "Checksum": "Y8+Py7kN23g=",
+      "Size": 4328
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo2_idle.png",
+      "Checksum": "2KnR/ugRGDk=",
+      "Size": 3554
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo2_shoot.png",
+      "Checksum": "bcxX4SgIl4k=",
+      "Size": 3889
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo2_weapon.png",
+      "Checksum": "VWbU3xFfrKw=",
+      "Size": 4095
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo3.png",
+      "Checksum": "1Ovz2BPHmjc=",
+      "Size": 3470
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo3_attack.png",
+      "Checksum": "pmueyav3kfc=",
+      "Size": 3467
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo3_cast.png",
+      "Checksum": "2Gpw6fTAork=",
+      "Size": 4027
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo3_idle.png",
+      "Checksum": "Gj2QFobYL1M=",
+      "Size": 3309
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo3_shoot.png",
+      "Checksum": "gqu8Mh+xg6o=",
+      "Size": 3702
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Hombre_Pelo3_weapon.png",
+      "Checksum": "PALkjuqKf8w=",
+      "Size": 3957
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo1.png",
+      "Checksum": "8rDCtvfosSg=",
+      "Size": 3474
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo1_attack.png",
+      "Checksum": "qsi94x/JUUg=",
+      "Size": 3435
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo1_cast.png",
+      "Checksum": "UR2knqSUGxw=",
+      "Size": 4075
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo1_idle.png",
+      "Checksum": "NanyDDBzwPU=",
+      "Size": 3312
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo1_shoot.png",
+      "Checksum": "2TwRmGIvOn4=",
+      "Size": 3682
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo1_weapon.png",
+      "Checksum": "XTH0y9IX8T0=",
+      "Size": 3888
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo2.png",
+      "Checksum": "plbaArM41Ho=",
+      "Size": 3590
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo2_attack.png",
+      "Checksum": "d5dEBZP74DU=",
+      "Size": 3544
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo2_cast.png",
+      "Checksum": "fFBt4buhFeE=",
+      "Size": 4234
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo2_idle.png",
+      "Checksum": "lOzjabMxLiM=",
+      "Size": 3569
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo2_shoot.png",
+      "Checksum": "nB2dphnd4cc=",
+      "Size": 3821
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo2_weapon.png",
+      "Checksum": "sYK2tJYE5ts=",
+      "Size": 3977
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo3.png",
+      "Checksum": "Hk/ZAhCuvcI=",
+      "Size": 3343
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo3_attack.png",
+      "Checksum": "nhtva0strAI=",
+      "Size": 3352
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo3_cast.png",
+      "Checksum": "KLyTO3yRo2c=",
+      "Size": 3951
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo3_idle.png",
+      "Checksum": "9NsCu0/DO0A=",
+      "Size": 3200
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo3_shoot.png",
+      "Checksum": "aEIQLe6B07Y=",
+      "Size": 3585
+    },
+    {
+      "Path": "resources/entities/Sanguimante_Mujer_Pelo3_weapon.png",
+      "Checksum": "F+mplA2I7mI=",
+      "Size": 3790
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo1.png",
+      "Checksum": "0Mpes5hDHuw=",
+      "Size": 3774
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo1_attack.png",
+      "Checksum": "zeeeo7uH960=",
+      "Size": 3695
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo1_cast.png",
+      "Checksum": "nw82x6hfAc4=",
+      "Size": 4422
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo1_idle.png",
+      "Checksum": "8rDM0xK5Fz0=",
+      "Size": 3483
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo1_shoot.png",
+      "Checksum": "JGkWXjxNbw0=",
+      "Size": 3923
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo1_weapon.png",
+      "Checksum": "8XgBicv9wrY=",
+      "Size": 4268
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo2.png",
+      "Checksum": "YIbgA6QQUaM=",
+      "Size": 3733
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo2_attack.png",
+      "Checksum": "rj52ZWGUEO4=",
+      "Size": 3657
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo2_cast.png",
+      "Checksum": "syFbYUqpnLQ=",
+      "Size": 4350
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo2_idle.png",
+      "Checksum": "Bke+vxmlV+E=",
+      "Size": 3403
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo2_shoot.png",
+      "Checksum": "P6f7mPwL6K8=",
+      "Size": 3853
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo2_weapon.png",
+      "Checksum": "vLKVTe+tdwY=",
+      "Size": 4184
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo3.png",
+      "Checksum": "a1Ns2hjqziI=",
+      "Size": 3906
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo3_attack.png",
+      "Checksum": "CqDd+cKTh84=",
+      "Size": 3775
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo3_cast.png",
+      "Checksum": "6LW1tXT8UFM=",
+      "Size": 4572
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo3_idle.png",
+      "Checksum": "w29Aiu+6CTE=",
+      "Size": 3628
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo3_shoot.png",
+      "Checksum": "fku66RFQaF8=",
+      "Size": 4004
+    },
+    {
+      "Path": "resources/entities/Titiritero_Hombre_Pelo3_weapon.png",
+      "Checksum": "aRyB8FKZaqs=",
+      "Size": 4290
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo1.png",
+      "Checksum": "frsk7llo2+s=",
+      "Size": 4022
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo1_attack.png",
+      "Checksum": "O58CIttlVgk=",
+      "Size": 3863
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo1_cast.png",
+      "Checksum": "AexM/FwZq2Y=",
+      "Size": 4599
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo1_idle.png",
+      "Checksum": "jZKycg87TwU=",
+      "Size": 3701
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo1_shoot.png",
+      "Checksum": "4doVBKJj/Xc=",
+      "Size": 4081
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo1_weapon.png",
+      "Checksum": "NfQJBwdCpOo=",
+      "Size": 4307
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo2.png",
+      "Checksum": "A1ApqdDrsz8=",
+      "Size": 3815
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo2_attack.png",
+      "Checksum": "dUvl3qQRn04=",
+      "Size": 3725
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo2_cast.png",
+      "Checksum": "/cz4Ly4cm0Q=",
+      "Size": 4556
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo2_idle.png",
+      "Checksum": "X3qHKXeibGM=",
+      "Size": 3524
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo2_shoot.png",
+      "Checksum": "w4DW8VWPR4Q=",
+      "Size": 3944
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo2_weapon.png",
+      "Checksum": "CgDcUGmFjEo=",
+      "Size": 4262
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo3.png",
+      "Checksum": "60RKacDecjw=",
+      "Size": 4108
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo3_attack.png",
+      "Checksum": "rNPHh6tgFt4=",
+      "Size": 4023
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo3_cast.png",
+      "Checksum": "znH4xeGzskg=",
+      "Size": 4756
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo3_idle.png",
+      "Checksum": "RRbOu/mNhxQ=",
+      "Size": 3857
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo3_shoot.png",
+      "Checksum": "LjUD0P+pX4M=",
+      "Size": 4272
+    },
+    {
+      "Path": "resources/entities/Titiritero_Mujer_Pelo3_weapon.png",
+      "Checksum": "G/GWzroMEqs=",
+      "Size": 4579
+    },
+    {
       "Path": "resources/entities/Valkor.png",
       "Checksum": "ckFYNaKdMms=",
       "Size": 16453
@@ -3001,6 +3911,36 @@
       "Path": "resources/faces/Administrador_Mujer_Pelo3.png",
       "Checksum": "yj0N55cgOIo=",
       "Size": 1102
+    },
+    {
+      "Path": "resources/faces/Alquimista_Hombre_Pelo1.png",
+      "Checksum": "Ek+GHs52e1k=",
+      "Size": 1074
+    },
+    {
+      "Path": "resources/faces/Alquimista_Hombre_Pelo2.png",
+      "Checksum": "HXfE528KlXs=",
+      "Size": 1100
+    },
+    {
+      "Path": "resources/faces/Alquimista_Hombre_Pelo3.png",
+      "Checksum": "x6vyWuJ6QQI=",
+      "Size": 1063
+    },
+    {
+      "Path": "resources/faces/Alquimista_Mujer_Pelo1.png",
+      "Checksum": "VnXnJoDJdsI=",
+      "Size": 1112
+    },
+    {
+      "Path": "resources/faces/Alquimista_Mujer_Pelo2.png",
+      "Checksum": "bWOGsFyz4NY=",
+      "Size": 1118
+    },
+    {
+      "Path": "resources/faces/Alquimista_Mujer_Pelo3.png",
+      "Checksum": "0SlP1AQchbw=",
+      "Size": 1123
     },
     {
       "Path": "resources/faces/Arquero_Hombre_Pelo1.png",
@@ -3061,6 +4001,11 @@
       "Path": "resources/faces/Asesino_Mujer_Pelo3.png",
       "Checksum": "eFBceqzTt7U=",
       "Size": 1091
+    },
+    {
+      "Path": "resources/faces/Avatar_Carmesi.png",
+      "Checksum": "kJcLTPSpmqw=",
+      "Size": 1020
     },
     {
       "Path": "resources/faces/base.png",
@@ -3263,6 +4208,36 @@
       "Size": 1144
     },
     {
+      "Path": "resources/faces/Monje_Hombre_Pelo1.png",
+      "Checksum": "KyhCXEB2Kvw=",
+      "Size": 896
+    },
+    {
+      "Path": "resources/faces/Monje_Hombre_Pelo2.png",
+      "Checksum": "ijon3nuyMmI=",
+      "Size": 983
+    },
+    {
+      "Path": "resources/faces/Monje_Hombre_Pelo3.png",
+      "Checksum": "z97osSpKfFE=",
+      "Size": 976
+    },
+    {
+      "Path": "resources/faces/Monje_Mujer_Pelo1.png",
+      "Checksum": "efVv6JRd8zI=",
+      "Size": 1021
+    },
+    {
+      "Path": "resources/faces/Monje_Mujer_Pelo2.png",
+      "Checksum": "dN37ugrm4Lk=",
+      "Size": 1080
+    },
+    {
+      "Path": "resources/faces/Monje_Mujer_Pelo3.png",
+      "Checksum": "cxEw1+2nLJg=",
+      "Size": 944
+    },
+    {
       "Path": "resources/faces/Ninja_Hombre_Pelo1.png",
       "Checksum": "Tp3WSazAwv4=",
       "Size": 1076
@@ -3443,6 +4418,36 @@
       "Size": 1113
     },
     {
+      "Path": "resources/faces/Sanguimante_Hombre_Pelo1.png",
+      "Checksum": "uzJJ/N+SWo8=",
+      "Size": 1020
+    },
+    {
+      "Path": "resources/faces/Sanguimante_Hombre_Pelo2.png",
+      "Checksum": "T0VaSacv1Jk=",
+      "Size": 1036
+    },
+    {
+      "Path": "resources/faces/Sanguimante_Hombre_Pelo3.png",
+      "Checksum": "2s+dBWGZW84=",
+      "Size": 986
+    },
+    {
+      "Path": "resources/faces/Sanguimante_Mujer_Pelo1.png",
+      "Checksum": "hdP7W5lezcc=",
+      "Size": 1080
+    },
+    {
+      "Path": "resources/faces/Sanguimante_Mujer_Pelo2.png",
+      "Checksum": "GWMwKu+FJLA=",
+      "Size": 1097
+    },
+    {
+      "Path": "resources/faces/Sanguimante_Mujer_Pelo3.png",
+      "Checksum": "3Q6n9t/LwQ4=",
+      "Size": 1006
+    },
+    {
       "Path": "resources/faces/soldier_f.png",
       "Checksum": "kLyxoYXFzSw=",
       "Size": 985
@@ -3451,6 +4456,36 @@
       "Path": "resources/faces/solider.png",
       "Checksum": "mulXBcT7uOk=",
       "Size": 970
+    },
+    {
+      "Path": "resources/faces/Titiritero_Hombre_Pelo1.png",
+      "Checksum": "+ly2kZ5vHBc=",
+      "Size": 1052
+    },
+    {
+      "Path": "resources/faces/Titiritero_Hombre_Pelo2.png",
+      "Checksum": "Adch7ZtUhWU=",
+      "Size": 1037
+    },
+    {
+      "Path": "resources/faces/Titiritero_Hombre_Pelo3.png",
+      "Checksum": "Kp2z4f0mx+o=",
+      "Size": 1154
+    },
+    {
+      "Path": "resources/faces/Titiritero_Mujer_Pelo1.png",
+      "Checksum": "GMYa3/9L18s=",
+      "Size": 1188
+    },
+    {
+      "Path": "resources/faces/Titiritero_Mujer_Pelo2.png",
+      "Checksum": "3NKUjolTekA=",
+      "Size": 1067
+    },
+    {
+      "Path": "resources/faces/Titiritero_Mujer_Pelo3.png",
+      "Checksum": "9ghmqeQYxZQ=",
+      "Size": 1184
     },
     {
       "Path": "resources/faces/Valkor.png",
@@ -5233,6 +6268,31 @@
       "Size": 374
     },
     {
+      "Path": "resources/items/caliz_sangre.png",
+      "Checksum": "ob53RcpPnZo=",
+      "Size": 339
+    },
+    {
+      "Path": "resources/items/campana_bronce.png",
+      "Checksum": "1BFQkc7C9gw=",
+      "Size": 378
+    },
+    {
+      "Path": "resources/items/carrete_hilos.png",
+      "Checksum": "T+qgD2BDe+k=",
+      "Size": 388
+    },
+    {
+      "Path": "resources/items/cerbatana_esporas.png",
+      "Checksum": "bi4VgGteG+Y=",
+      "Size": 465
+    },
+    {
+      "Path": "resources/items/cerbatana_torneo.png",
+      "Checksum": "W4BrzDmcmWo=",
+      "Size": 419
+    },
+    {
       "Path": "resources/items/emblema_victoria_bronce.png",
       "Checksum": "eNr3ZegKqss=",
       "Size": 606
@@ -5253,9 +6313,19 @@
       "Size": 618
     },
     {
+      "Path": "resources/items/incensario_dorado.png",
+      "Checksum": "1vsfPa4nFdE=",
+      "Size": 381
+    },
+    {
       "Path": "resources/items/medalla_de_victoria.png",
       "Checksum": "p1tJJqWmcJo=",
       "Size": 601
+    },
+    {
+      "Path": "resources/items/orbe_carmesi.png",
+      "Checksum": "cQzfPFNvufo=",
+      "Size": 495
     },
     {
       "Path": "resources/items/proyectil_bala_pistola.png",
@@ -5286,6 +6356,11 @@
       "Path": "resources/items/proyectil_orbe_vida.png",
       "Checksum": "iEcQzGpJ1+Q=",
       "Size": 451
+    },
+    {
+      "Path": "resources/items/tijera_espectral.png",
+      "Checksum": "Jbe71fb5Wqo=",
+      "Size": 416
     },
     {
       "Path": "resources/misc/attributes.png",
@@ -5368,6 +6443,11 @@
       "Size": 679129
     },
     {
+      "Path": "resources/music/bgm_arena_deathmatch.ogg",
+      "Checksum": "MMp6H8lo4Ls=",
+      "Size": 731813
+    },
+    {
       "Path": "resources/music/bgm_campeon_mundial.ogg",
       "Checksum": "0Sn7zkHrvpc=",
       "Size": 681324
@@ -5401,6 +6481,11 @@
       "Path": "resources/music/bgm_sala_post_partido.ogg",
       "Checksum": "CdnwZ9FnMxA=",
       "Size": 614717
+    },
+    {
+      "Path": "resources/music/bgm_torneo_retos.ogg",
+      "Checksum": "XrriI93GPSY=",
+      "Size": 783676
     },
     {
       "Path": "resources/music/ost_01_menu.ogg",
@@ -5673,6 +6758,156 @@
       "Size": 2041
     },
     {
+      "Path": "resources/paperdolls/CalizSangre.png",
+      "Checksum": "c7clM970jbA=",
+      "Size": 1076
+    },
+    {
+      "Path": "resources/paperdolls/CalizSangre_attack.png",
+      "Checksum": "lpZ3tiry/0E=",
+      "Size": 1092
+    },
+    {
+      "Path": "resources/paperdolls/CalizSangre_cast.png",
+      "Checksum": "nqhLPLpdYeE=",
+      "Size": 1227
+    },
+    {
+      "Path": "resources/paperdolls/CalizSangre_idle.png",
+      "Checksum": "j6iLRjsbWXo=",
+      "Size": 1030
+    },
+    {
+      "Path": "resources/paperdolls/CalizSangre_shoot.png",
+      "Checksum": "TQ8LvlrqN2I=",
+      "Size": 1144
+    },
+    {
+      "Path": "resources/paperdolls/CalizSangre_weapon.png",
+      "Checksum": "D8p5i24aKFk=",
+      "Size": 1238
+    },
+    {
+      "Path": "resources/paperdolls/CampanaBronce.png",
+      "Checksum": "yk4yzXaxMWQ=",
+      "Size": 1244
+    },
+    {
+      "Path": "resources/paperdolls/CampanaBronce_attack.png",
+      "Checksum": "60HQR8cdhYs=",
+      "Size": 1289
+    },
+    {
+      "Path": "resources/paperdolls/CampanaBronce_cast.png",
+      "Checksum": "g3m9uxsxz1I=",
+      "Size": 1467
+    },
+    {
+      "Path": "resources/paperdolls/CampanaBronce_idle.png",
+      "Checksum": "D4X9OS/BMTA=",
+      "Size": 988
+    },
+    {
+      "Path": "resources/paperdolls/CampanaBronce_shoot.png",
+      "Checksum": "KH27/TFFHEo=",
+      "Size": 1276
+    },
+    {
+      "Path": "resources/paperdolls/CampanaBronce_weapon.png",
+      "Checksum": "aViF26uMaCg=",
+      "Size": 1457
+    },
+    {
+      "Path": "resources/paperdolls/CarreteHilos.png",
+      "Checksum": "Pfpf9BismnE=",
+      "Size": 1383
+    },
+    {
+      "Path": "resources/paperdolls/CarreteHilos_attack.png",
+      "Checksum": "UcpdxXsciRA=",
+      "Size": 1400
+    },
+    {
+      "Path": "resources/paperdolls/CarreteHilos_cast.png",
+      "Checksum": "o7i5TG/vrOI=",
+      "Size": 1552
+    },
+    {
+      "Path": "resources/paperdolls/CarreteHilos_idle.png",
+      "Checksum": "3nB0GM8HSP4=",
+      "Size": 1227
+    },
+    {
+      "Path": "resources/paperdolls/CarreteHilos_shoot.png",
+      "Checksum": "majcjHQRYCI=",
+      "Size": 1482
+    },
+    {
+      "Path": "resources/paperdolls/CarreteHilos_weapon.png",
+      "Checksum": "EtAHKSRyf1A=",
+      "Size": 1631
+    },
+    {
+      "Path": "resources/paperdolls/CerbatanaEsporas.png",
+      "Checksum": "o835OC6Xgas=",
+      "Size": 1037
+    },
+    {
+      "Path": "resources/paperdolls/CerbatanaEsporas_attack.png",
+      "Checksum": "D7J5qAG4efE=",
+      "Size": 1015
+    },
+    {
+      "Path": "resources/paperdolls/CerbatanaEsporas_cast.png",
+      "Checksum": "6Oam2tV/lug=",
+      "Size": 1226
+    },
+    {
+      "Path": "resources/paperdolls/CerbatanaEsporas_idle.png",
+      "Checksum": "DKSmioZ9DlY=",
+      "Size": 915
+    },
+    {
+      "Path": "resources/paperdolls/CerbatanaEsporas_shoot.png",
+      "Checksum": "W3hGWb1fJtU=",
+      "Size": 1223
+    },
+    {
+      "Path": "resources/paperdolls/CerbatanaEsporas_weapon.png",
+      "Checksum": "tvQ4UsUhu9w=",
+      "Size": 1218
+    },
+    {
+      "Path": "resources/paperdolls/CerbatanaTorneo.png",
+      "Checksum": "on7aO6ZKRoU=",
+      "Size": 1111
+    },
+    {
+      "Path": "resources/paperdolls/CerbatanaTorneo_attack.png",
+      "Checksum": "77Cl0Mi4sAs=",
+      "Size": 1075
+    },
+    {
+      "Path": "resources/paperdolls/CerbatanaTorneo_cast.png",
+      "Checksum": "IpPGq676MIk=",
+      "Size": 1243
+    },
+    {
+      "Path": "resources/paperdolls/CerbatanaTorneo_idle.png",
+      "Checksum": "Uk+ZM81VEqE=",
+      "Size": 909
+    },
+    {
+      "Path": "resources/paperdolls/CerbatanaTorneo_shoot.png",
+      "Checksum": "EQI3PxhSDeI=",
+      "Size": 1215
+    },
+    {
+      "Path": "resources/paperdolls/CerbatanaTorneo_weapon.png",
+      "Checksum": "E7idUCEvYq4=",
+      "Size": 1266
+    },
+    {
       "Path": "resources/paperdolls/DagaCarmesin.png",
       "Checksum": "qnvX1USBsGU=",
       "Size": 1328
@@ -5913,6 +7148,36 @@
       "Size": 2119
     },
     {
+      "Path": "resources/paperdolls/IncensarioDorado.png",
+      "Checksum": "OB1i2dEbtpc=",
+      "Size": 1393
+    },
+    {
+      "Path": "resources/paperdolls/IncensarioDorado_attack.png",
+      "Checksum": "geAZVEAGEMQ=",
+      "Size": 1384
+    },
+    {
+      "Path": "resources/paperdolls/IncensarioDorado_cast.png",
+      "Checksum": "vlxlgKvLy0Y=",
+      "Size": 1550
+    },
+    {
+      "Path": "resources/paperdolls/IncensarioDorado_idle.png",
+      "Checksum": "ezgXpcR+wvA=",
+      "Size": 1215
+    },
+    {
+      "Path": "resources/paperdolls/IncensarioDorado_shoot.png",
+      "Checksum": "wpn1gB3R0Zg=",
+      "Size": 1410
+    },
+    {
+      "Path": "resources/paperdolls/IncensarioDorado_weapon.png",
+      "Checksum": "jCvAs8K6Vfw=",
+      "Size": 1557
+    },
+    {
       "Path": "resources/paperdolls/KatanaNinja.png",
       "Checksum": "R01hdXJyvH0=",
       "Size": 1293
@@ -6063,6 +7328,36 @@
       "Size": 2007
     },
     {
+      "Path": "resources/paperdolls/OrbeCarmesi.png",
+      "Checksum": "N+wa4323ZJU=",
+      "Size": 1212
+    },
+    {
+      "Path": "resources/paperdolls/OrbeCarmesi_attack.png",
+      "Checksum": "ZRLgwyJBLCM=",
+      "Size": 1225
+    },
+    {
+      "Path": "resources/paperdolls/OrbeCarmesi_cast.png",
+      "Checksum": "iK+wcLZnJQ4=",
+      "Size": 1377
+    },
+    {
+      "Path": "resources/paperdolls/OrbeCarmesi_idle.png",
+      "Checksum": "P0w5KZm+H9c=",
+      "Size": 1146
+    },
+    {
+      "Path": "resources/paperdolls/OrbeCarmesi_shoot.png",
+      "Checksum": "OMJ6tWANKH0=",
+      "Size": 1289
+    },
+    {
+      "Path": "resources/paperdolls/OrbeCarmesi_weapon.png",
+      "Checksum": "yUF3w44Jxos=",
+      "Size": 1368
+    },
+    {
       "Path": "resources/paperdolls/PistolaChispas.png",
       "Checksum": "F3KoerWU92c=",
       "Size": 1022
@@ -6211,6 +7506,36 @@
       "Path": "resources/paperdolls/ShurikenAcero_weapon.png",
       "Checksum": "eIPyAylerJU=",
       "Size": 1459
+    },
+    {
+      "Path": "resources/paperdolls/TijeraEspectral.png",
+      "Checksum": "OTEoxIi3Im4=",
+      "Size": 1264
+    },
+    {
+      "Path": "resources/paperdolls/TijeraEspectral_attack.png",
+      "Checksum": "sLwXjeiUGHw=",
+      "Size": 1284
+    },
+    {
+      "Path": "resources/paperdolls/TijeraEspectral_cast.png",
+      "Checksum": "nSnC+FqnlMU=",
+      "Size": 1420
+    },
+    {
+      "Path": "resources/paperdolls/TijeraEspectral_idle.png",
+      "Checksum": "cdTY3sY221w=",
+      "Size": 1079
+    },
+    {
+      "Path": "resources/paperdolls/TijeraEspectral_shoot.png",
+      "Checksum": "ka18xoima7I=",
+      "Size": 1329
+    },
+    {
+      "Path": "resources/paperdolls/TijeraEspectral_weapon.png",
+      "Checksum": "aj+5Gu7VoCo=",
+      "Size": 1441
     },
     {
       "Path": "resources/resources/1_Cactus Stump.png",
@@ -6473,6 +7798,11 @@
       "Size": 1088
     },
     {
+      "Path": "resources/sounds/acorde_de_silencio.wav",
+      "Checksum": "Z7vOXhnYKAc=",
+      "Size": 67076
+    },
+    {
       "Path": "resources/sounds/ataque_arco_basico.wav",
       "Checksum": "8Kelbt+uvoQ=",
       "Size": 28268
@@ -6493,6 +7823,41 @@
       "Size": 42380
     },
     {
+      "Path": "resources/sounds/ataque_caliz_sangre.wav",
+      "Checksum": "YyJzHOjD244=",
+      "Size": 44144
+    },
+    {
+      "Path": "resources/sounds/ataque_campana_bronce.wav",
+      "Checksum": "yN5z3VftcKg=",
+      "Size": 47672
+    },
+    {
+      "Path": "resources/sounds/ataque_carrete_basico.wav",
+      "Checksum": "GdIFXuTOIzw=",
+      "Size": 37088
+    },
+    {
+      "Path": "resources/sounds/ataque_cerbatana_basico.wav",
+      "Checksum": "u+CK5gXpcc4=",
+      "Size": 33560
+    },
+    {
+      "Path": "resources/sounds/ataque_cerbatana_esporas.wav",
+      "Checksum": "ZNiTOpCRNJA=",
+      "Size": 40616
+    },
+    {
+      "Path": "resources/sounds/ataque_incensario_dorado.wav",
+      "Checksum": "444RbVVHkX8=",
+      "Size": 44144
+    },
+    {
+      "Path": "resources/sounds/ataque_orbe_carmesi.wav",
+      "Checksum": "Ed7BfxGDqOg=",
+      "Size": 38852
+    },
+    {
       "Path": "resources/sounds/ataque_pistola_basico.wav",
       "Checksum": "M6mWGyiS5Mk=",
       "Size": 31796
@@ -6501,6 +7866,11 @@
       "Path": "resources/sounds/ataque_rifle_basico.wav",
       "Checksum": "VsHOTZ5fxoc=",
       "Size": 45908
+    },
+    {
+      "Path": "resources/sounds/ataque_tijera_espectral.wav",
+      "Checksum": "EjzxIZOLVpM=",
+      "Size": 42380
     },
     {
       "Path": "resources/sounds/aura_atrapado_snare_loop.wav",
@@ -6698,6 +8068,11 @@
       "Size": 39734
     },
     {
+      "Path": "resources/sounds/aura_veneno_tick.wav",
+      "Checksum": "Z1fwZsli+uw=",
+      "Size": 37088
+    },
+    {
       "Path": "resources/sounds/bala_pesada_impacto.wav",
       "Checksum": "BLvP5l8WjK8=",
       "Size": 66194
@@ -6728,6 +8103,11 @@
       "Size": 81188
     },
     {
+      "Path": "resources/sounds/campana_inquebrantable.wav",
+      "Checksum": "3ieq7nauzJ4=",
+      "Size": 77660
+    },
+    {
       "Path": "resources/sounds/cancion_de_celeridad.wav",
       "Checksum": "GfC7AwM6CxY=",
       "Size": 77660
@@ -6736,6 +8116,11 @@
       "Path": "resources/sounds/capa_de_niebla.wav",
       "Checksum": "SetIhpk9dLs=",
       "Size": 83834
+    },
+    {
+      "Path": "resources/sounds/carga_del_duelista.wav",
+      "Checksum": "gIZaB0f1F7A=",
+      "Size": 52964
     },
     {
       "Path": "resources/sounds/casteo_arcano.wav",
@@ -6773,9 +8158,34 @@
       "Size": 136754
     },
     {
+      "Path": "resources/sounds/castigo_divino.wav",
+      "Checksum": "/koYoxWFgeA=",
+      "Size": 77660
+    },
+    {
       "Path": "resources/sounds/corte_hemorragico.wav",
       "Checksum": "BZ2B6o1rpoE=",
       "Size": 60020
+    },
+    {
+      "Path": "resources/sounds/corte_relampago.wav",
+      "Checksum": "UYUTRUjgCJ8=",
+      "Size": 54728
+    },
+    {
+      "Path": "resources/sounds/corte_repulsor.wav",
+      "Checksum": "ofs+jXJExDU=",
+      "Size": 58256
+    },
+    {
+      "Path": "resources/sounds/dardo_venenoso_cast.wav",
+      "Checksum": "EUrsukf8E9w=",
+      "Size": 45908
+    },
+    {
+      "Path": "resources/sounds/dardo_venenoso_hit.wav",
+      "Checksum": "1KsM/2DT/DE=",
+      "Size": 44144
     },
     {
       "Path": "resources/sounds/destello_cegador.wav",
@@ -6803,6 +8213,11 @@
       "Size": 54728
     },
     {
+      "Path": "resources/sounds/eco_atraviesamuros_cast.wav",
+      "Checksum": "UPOW+ilEPS0=",
+      "Size": 56492
+    },
+    {
       "Path": "resources/sounds/egida_inmortal.wav",
       "Checksum": "UmVkzRA3oLw=",
       "Size": 176444
@@ -6828,9 +8243,24 @@
       "Size": 51200
     },
     {
+      "Path": "resources/sounds/explosion_coagulada.wav",
+      "Checksum": "whNT/wWGEfc=",
+      "Size": 74132
+    },
+    {
       "Path": "resources/sounds/explosion_espiral.wav",
       "Checksum": "WkTKh6XAUbY=",
       "Size": 86480
+    },
+    {
+      "Path": "resources/sounds/extasis_transform.wav",
+      "Checksum": "D/4s9qJULVg=",
+      "Size": 81188
+    },
+    {
+      "Path": "resources/sounds/flecha_cegadora.wav",
+      "Checksum": "0GkY2pYq7+A=",
+      "Size": 60020
     },
     {
       "Path": "resources/sounds/flecha_precisa_impacto.wav",
@@ -6898,6 +8328,16 @@
       "Size": 176444
     },
     {
+      "Path": "resources/sounds/hilo_de_traccion_cast.wav",
+      "Checksum": "o65xEvnUNek=",
+      "Size": 49436
+    },
+    {
+      "Path": "resources/sounds/hongo_explosion.wav",
+      "Checksum": "FNjaxZ0NXgo=",
+      "Size": 72368
+    },
+    {
       "Path": "resources/sounds/impacto_bala_basica.wav",
       "Checksum": "xokcYqQIh6c=",
       "Size": 28268
@@ -6923,9 +8363,19 @@
       "Size": 39734
     },
     {
+      "Path": "resources/sounds/imposicion_de_manos.wav",
+      "Checksum": "Fug37/gHN/s=",
+      "Size": 75014
+    },
+    {
       "Path": "resources/sounds/juicio_sagrado.wav",
       "Checksum": "oHmMLdswdu4=",
       "Size": 83834
+    },
+    {
+      "Path": "resources/sounds/lanza_hematica_cast.wav",
+      "Checksum": "Vih+WqTx4aw=",
+      "Size": 51200
     },
     {
       "Path": "resources/sounds/lluvia_de_cenizas.wav",
@@ -6948,6 +8398,11 @@
       "Size": 81188
     },
     {
+      "Path": "resources/sounds/marca_del_silencio.wav",
+      "Checksum": "fhM3q8i90WE=",
+      "Size": 58256
+    },
+    {
       "Path": "resources/sounds/meteoro.wav",
       "Checksum": "+BqX4TZcxP4=",
       "Size": 121760
@@ -6956,6 +8411,16 @@
       "Path": "resources/sounds/mina.wav",
       "Checksum": "pBnFljjk6VQ=",
       "Size": 83834
+    },
+    {
+      "Path": "resources/sounds/nova_de_escarcha.wav",
+      "Checksum": "GvOzCDT5mqk=",
+      "Size": 72368
+    },
+    {
+      "Path": "resources/sounds/nube_corrosiva_cast.wav",
+      "Checksum": "0raZP2Y/GaM=",
+      "Size": 75014
     },
     {
       "Path": "resources/sounds/octave-beep-tapped (2).wav",
@@ -7013,6 +8478,21 @@
       "Size": 48554
     },
     {
+      "Path": "resources/sounds/onda_purificadora.wav",
+      "Checksum": "57VGiIdjmAo=",
+      "Size": 67076
+    },
+    {
+      "Path": "resources/sounds/pacto_carmesi.wav",
+      "Checksum": "MpmvRmbEKIY=",
+      "Size": 61784
+    },
+    {
+      "Path": "resources/sounds/parpadeo_runico.wav",
+      "Checksum": "PAJbrVcGlog=",
+      "Size": 45908
+    },
+    {
       "Path": "resources/sounds/paso_del_viento.wav",
       "Checksum": "pp2qf9XtuhM=",
       "Size": 57374
@@ -7068,9 +8548,19 @@
       "Size": 105884
     },
     {
+      "Path": "resources/sounds/salto_del_eco.wav",
+      "Checksum": "tyL0pS1O4AI=",
+      "Size": 51200
+    },
+    {
       "Path": "resources/sounds/shuriken.wav",
       "Checksum": "09SjA42gwEQ=",
       "Size": 48554
+    },
+    {
+      "Path": "resources/sounds/sifon_vital.wav",
+      "Checksum": "YVaVXT8OGWU=",
+      "Size": 68840
     },
     {
       "Path": "resources/sounds/sobrecarga_arcana.wav",
@@ -7088,14 +8578,59 @@
       "Size": 132344
     },
     {
+      "Path": "resources/sounds/tanido_sismico.wav",
+      "Checksum": "D01Xu343JVE=",
+      "Size": 83834
+    },
+    {
+      "Path": "resources/sounds/telar_del_destino.wav",
+      "Checksum": "APe+k6kxilY=",
+      "Size": 81188
+    },
+    {
+      "Path": "resources/sounds/tijeretazo_cruzado.wav",
+      "Checksum": "JbKbS688zGY=",
+      "Size": 54728
+    },
+    {
+      "Path": "resources/sounds/titere_forzado_cast.wav",
+      "Checksum": "WUzzNYtBls0=",
+      "Size": 63548
+    },
+    {
       "Path": "resources/sounds/torbellino.wav",
       "Checksum": "nzyfH0HpQBw=",
       "Size": 77660
     },
     {
+      "Path": "resources/sounds/torneo_eliminacion.wav",
+      "Checksum": "xMQOdBPLDdE=",
+      "Size": 75014
+    },
+    {
+      "Path": "resources/sounds/torneo_podio_top3.wav",
+      "Checksum": "zwwodXYQFAY=",
+      "Size": 141164
+    },
+    {
+      "Path": "resources/sounds/torneo_ronda_inicio.wav",
+      "Checksum": "tHFHHVmtBUE=",
+      "Size": 83834
+    },
+    {
       "Path": "resources/sounds/trampa_de_cepo.wav",
       "Checksum": "uiacxebqEuE=",
       "Size": 48554
+    },
+    {
+      "Path": "resources/sounds/voltereta_tactica.wav",
+      "Checksum": "H2Jrvl0KcXo=",
+      "Size": 48554
+    },
+    {
+      "Path": "resources/spells/acorde_de_silencio.png",
+      "Checksum": "rat/z8+wzhY=",
+      "Size": 795
     },
     {
       "Path": "resources/spells/aura_de_bastion.png",
@@ -7153,6 +8688,16 @@
       "Size": 729
     },
     {
+      "Path": "resources/spells/campana_inquebrantable.png",
+      "Checksum": "cbGDHGAmzJ0=",
+      "Size": 706
+    },
+    {
+      "Path": "resources/spells/camuflaje_del_bosque.png",
+      "Checksum": "JHCgqKd2rso=",
+      "Size": 726
+    },
+    {
       "Path": "resources/spells/cancion_de_celeridad.png",
       "Checksum": "eJpDMxRE9EQ=",
       "Size": 791
@@ -7163,9 +8708,39 @@
       "Size": 778
     },
     {
+      "Path": "resources/spells/carga_del_duelista.png",
+      "Checksum": "vtD92BEr9yI=",
+      "Size": 793
+    },
+    {
+      "Path": "resources/spells/castigo_divino.png",
+      "Checksum": "Z821ptB1COs=",
+      "Size": 822
+    },
+    {
       "Path": "resources/spells/corte_hemorragico.png",
       "Checksum": "hL6T1HTIhuc=",
       "Size": 864
+    },
+    {
+      "Path": "resources/spells/corte_relampago.png",
+      "Checksum": "z3YV9jm5Gp4=",
+      "Size": 946
+    },
+    {
+      "Path": "resources/spells/corte_repulsor.png",
+      "Checksum": "k8O9FVh5D34=",
+      "Size": 709
+    },
+    {
+      "Path": "resources/spells/dardo_cegador.png",
+      "Checksum": "MFZ7d7oLhvY=",
+      "Size": 863
+    },
+    {
+      "Path": "resources/spells/dardo_venenoso.png",
+      "Checksum": "U6nhV9D+eck=",
+      "Size": 855
     },
     {
       "Path": "resources/spells/debuff_dano_fisico.png",
@@ -7223,6 +8798,11 @@
       "Size": 788
     },
     {
+      "Path": "resources/spells/eco_atraviesamuros.png",
+      "Checksum": "LkkYloFjAOk=",
+      "Size": 722
+    },
+    {
       "Path": "resources/spells/egida_inmortal.png",
       "Checksum": "aO1589yJna0=",
       "Size": 885
@@ -7273,9 +8853,24 @@
       "Size": 826
     },
     {
+      "Path": "resources/spells/explosion_coagulada.png",
+      "Checksum": "AbDeqO6YNW8=",
+      "Size": 743
+    },
+    {
       "Path": "resources/spells/explosion_espiral.png",
       "Checksum": "SZDKuHkjUYI=",
       "Size": 771
+    },
+    {
+      "Path": "resources/spells/extasis_de_sangre.png",
+      "Checksum": "c2RU9uxYtIQ=",
+      "Size": 591
+    },
+    {
+      "Path": "resources/spells/flecha_cegadora.png",
+      "Checksum": "QPOo0xD1s6k=",
+      "Size": 973
     },
     {
       "Path": "resources/spells/flecha_precisa.png",
@@ -7338,9 +8933,29 @@
       "Size": 843
     },
     {
+      "Path": "resources/spells/hilo_de_traccion.png",
+      "Checksum": "jOlVZCUjuc4=",
+      "Size": 709
+    },
+    {
+      "Path": "resources/spells/hongo_de_esporas.png",
+      "Checksum": "RBbbWuCc7XQ=",
+      "Size": 836
+    },
+    {
+      "Path": "resources/spells/imposicion_de_manos.png",
+      "Checksum": "TA4Sxl0M7Rs=",
+      "Size": 875
+    },
+    {
       "Path": "resources/spells/juicio_sagrado.png",
       "Checksum": "iiyk6hND9R4=",
       "Size": 867
+    },
+    {
+      "Path": "resources/spells/lanza_hematica.png",
+      "Checksum": "Jd3/ZOSBByY=",
+      "Size": 660
     },
     {
       "Path": "resources/spells/lluvia_de_cenizas.png",
@@ -7363,6 +8978,11 @@
       "Size": 870
     },
     {
+      "Path": "resources/spells/marca_del_silencio.png",
+      "Checksum": "9rWsdHqe4fI=",
+      "Size": 791
+    },
+    {
       "Path": "resources/spells/meteoro.png",
       "Checksum": "dDziEUbU7wg=",
       "Size": 901
@@ -7373,6 +8993,16 @@
       "Size": 771
     },
     {
+      "Path": "resources/spells/nova_de_escarcha.png",
+      "Checksum": "h4ttBnoWhGA=",
+      "Size": 963
+    },
+    {
+      "Path": "resources/spells/nube_corrosiva.png",
+      "Checksum": "XYcxDYWMAs8=",
+      "Size": 746
+    },
+    {
       "Path": "resources/spells/ola_de_regeneracion.png",
       "Checksum": "QNpffm1ebOY=",
       "Size": 789
@@ -7381,6 +9011,21 @@
       "Path": "resources/spells/onda_de_choque.png",
       "Checksum": "qzF+UtjOk+Y=",
       "Size": 772
+    },
+    {
+      "Path": "resources/spells/onda_purificadora.png",
+      "Checksum": "uWfvkWzRNso=",
+      "Size": 676
+    },
+    {
+      "Path": "resources/spells/pacto_carmesi.png",
+      "Checksum": "G01rB+xxljQ=",
+      "Size": 724
+    },
+    {
+      "Path": "resources/spells/parpadeo_runico.png",
+      "Checksum": "8ohwcHpspeU=",
+      "Size": 817
     },
     {
       "Path": "resources/spells/paso_del_viento.png",
@@ -7428,9 +9073,19 @@
       "Size": 907
     },
     {
+      "Path": "resources/spells/salto_del_eco.png",
+      "Checksum": "41soAvOAU4I=",
+      "Size": 786
+    },
+    {
       "Path": "resources/spells/shuriken.png",
       "Checksum": "91w1DwHI56k=",
       "Size": 906
+    },
+    {
+      "Path": "resources/spells/sifon_vital.png",
+      "Checksum": "NZ9k0e7iZ2g=",
+      "Size": 703
     },
     {
       "Path": "resources/spells/sobrecarga_arcana.png",
@@ -7448,6 +9103,26 @@
       "Size": 935
     },
     {
+      "Path": "resources/spells/tanido_sismico.png",
+      "Checksum": "y/p4C4/a3ho=",
+      "Size": 685
+    },
+    {
+      "Path": "resources/spells/telar_del_destino.png",
+      "Checksum": "6PS4rNjZeFg=",
+      "Size": 886
+    },
+    {
+      "Path": "resources/spells/tijeretazo_cruzado.png",
+      "Checksum": "VjAvxLGk9i8=",
+      "Size": 682
+    },
+    {
+      "Path": "resources/spells/titere_forzado.png",
+      "Checksum": "6IAXQPXHvwI=",
+      "Size": 739
+    },
+    {
       "Path": "resources/spells/torbellino.png",
       "Checksum": "CVbmk18hd0g=",
       "Size": 762
@@ -7456,6 +9131,11 @@
       "Path": "resources/spells/trampa_de_cepo.png",
       "Checksum": "+4d43TPXm94=",
       "Size": 795
+    },
+    {
+      "Path": "resources/spells/voltereta_tactica.png",
+      "Checksum": "c5t14sjZq/4=",
+      "Size": 888
     },
     {
       "Path": "resources/tilesets/1 Autotile (27).png",
