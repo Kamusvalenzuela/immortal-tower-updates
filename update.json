@@ -1,6 +1,6 @@
 {
   "TrustCache": true,
-  "TotalSize": 126351184,
+  "TotalSize": 126373334,
   "Files": [
     {
       "Path": "Inmortal_client.exe",
@@ -1574,33 +1574,33 @@
     },
     {
       "Path": "resources/entities/Avatar_Carmesi.png",
-      "Checksum": "Z9XDYzoxb60=",
-      "Size": 4444
+      "Checksum": "RIuAgHM+zn0=",
+      "Size": 7549
     },
     {
       "Path": "resources/entities/Avatar_Carmesi_attack.png",
-      "Checksum": "IR/9z7Lhjdo=",
-      "Size": 4506
+      "Checksum": "DFQgjg2popk=",
+      "Size": 8452
     },
     {
       "Path": "resources/entities/Avatar_Carmesi_cast.png",
-      "Checksum": "ywQvorNrSDs=",
-      "Size": 4536
+      "Checksum": "Vo8/3YmxvqE=",
+      "Size": 8458
     },
     {
       "Path": "resources/entities/Avatar_Carmesi_idle.png",
-      "Checksum": "Z9XDYzoxb60=",
-      "Size": 4444
+      "Checksum": "CKjIZFbd/DA=",
+      "Size": 8096
     },
     {
       "Path": "resources/entities/Avatar_Carmesi_shoot.png",
-      "Checksum": "Z9XDYzoxb60=",
-      "Size": 4444
+      "Checksum": "6Owmy0X23vc=",
+      "Size": 7739
     },
     {
       "Path": "resources/entities/Avatar_Carmesi_weapon.png",
-      "Checksum": "IR/9z7Lhjdo=",
-      "Size": 4506
+      "Checksum": "DFQgjg2popk=",
+      "Size": 8452
     },
     {
       "Path": "resources/entities/Buffer_Hombre_Pelo1.png",
@@ -4004,8 +4004,8 @@
     },
     {
       "Path": "resources/faces/Avatar_Carmesi.png",
-      "Checksum": "kJcLTPSpmqw=",
-      "Size": 1020
+      "Checksum": "jjF37KiZSkc=",
+      "Size": 1304
     },
     {
       "Path": "resources/faces/base.png",
@@ -5419,7 +5419,7 @@
     },
     {
       "Path": "resources/gui/layouts/game/PlayerBox.json",
-      "Checksum": "XI3JafW1KPs=",
+      "Checksum": "z5VzSXEXLlU=",
       "Size": 19628
     },
     {
