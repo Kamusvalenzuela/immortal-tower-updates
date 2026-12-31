@@ -1,6 +1,6 @@
 {
   "TrustCache": true,
-  "TotalSize": 126373334,
+  "TotalSize": 126739826,
   "Files": [
     {
       "Path": "Inmortal_client.exe",
@@ -376,6 +376,56 @@
       "Path": "resources/animations/fx_ronda_inicio.png",
       "Checksum": "9G+NxxGpcRQ=",
       "Size": 3078
+    },
+    {
+      "Path": "resources/animations/gacha_01_comun.png",
+      "Checksum": "ZCEWbDl/4eg=",
+      "Size": 51560
+    },
+    {
+      "Path": "resources/animations/gacha_02_poco_comun.png",
+      "Checksum": "xSApwCxXmNA=",
+      "Size": 71717
+    },
+    {
+      "Path": "resources/animations/gacha_03_raro.png",
+      "Checksum": "kuEnO4PrbmM=",
+      "Size": 85793
+    },
+    {
+      "Path": "resources/animations/gacha_04_epico.png",
+      "Checksum": "2ThEsfJMhCM=",
+      "Size": 96966
+    },
+    {
+      "Path": "resources/animations/gacha_05_legendario.png",
+      "Checksum": "KX2wxQpBtt0=",
+      "Size": 133534
+    },
+    {
+      "Path": "resources/animations/gacha_06_mitico.png",
+      "Checksum": "5mb8Ce0bWrw=",
+      "Size": 150807
+    },
+    {
+      "Path": "resources/animations/gacha_07_ancestral.png",
+      "Checksum": "Y8pGXQ/Wj2U=",
+      "Size": 154602
+    },
+    {
+      "Path": "resources/animations/gacha_08_celestial.png",
+      "Checksum": "KIXMg1Ff9ss=",
+      "Size": 197986
+    },
+    {
+      "Path": "resources/animations/gacha_09_divino.png",
+      "Checksum": "cqLROtlngPA=",
+      "Size": 243949
+    },
+    {
+      "Path": "resources/animations/gacha_10_inmortal.png",
+      "Checksum": "S5T65FN9a5I=",
+      "Size": 322575
     },
     {
       "Path": "resources/animations/golpe_contundente.png",
@@ -5419,7 +5469,7 @@
     },
     {
       "Path": "resources/gui/layouts/game/PlayerBox.json",
-      "Checksum": "z5VzSXEXLlU=",
+      "Checksum": "OdfZKY7X+vg=",
       "Size": 19628
     },
     {
@@ -5434,7 +5484,7 @@
     },
     {
       "Path": "resources/gui/layouts/game/QuestOfferWindow.json",
-      "Checksum": "AsCqItfrolY=",
+      "Checksum": "/tnPoQ7WFyQ=",
       "Size": 21614
     },
     {
@@ -6003,11 +6053,6 @@
       "Size": 104426
     },
     {
-      "Path": "resources/images/12.png",
-      "Checksum": "uZ2dsBZGtik=",
-      "Size": 1854034
-    },
-    {
       "Path": "resources/images/13.png",
       "Checksum": "3oV1/7vaQvQ=",
       "Size": 224679
@@ -6068,9 +6113,84 @@
       "Size": 12400
     },
     {
-      "Path": "resources/images/bg.png",
-      "Checksum": "uBpgZPE0PCQ=",
-      "Size": 1506854
+      "Path": "resources/images/banner_eliminado_16vos.png",
+      "Checksum": "eb/SoO3zWtk=",
+      "Size": 4461
+    },
+    {
+      "Path": "resources/images/banner_eliminado_4tos.png",
+      "Checksum": "QzMTQJrXlNM=",
+      "Size": 4550
+    },
+    {
+      "Path": "resources/images/banner_eliminado_8vos.png",
+      "Checksum": "scFTxlpj81c=",
+      "Size": 4482
+    },
+    {
+      "Path": "resources/images/banner_eliminado_final.png",
+      "Checksum": "goeJnss/B28=",
+      "Size": 5057
+    },
+    {
+      "Path": "resources/images/banner_eliminado_semifinal.png",
+      "Checksum": "L3LGT3Ufgn8=",
+      "Size": 4830
+    },
+    {
+      "Path": "resources/images/banner_ganaste_16vos.png",
+      "Checksum": "MfrJAgTHOXw=",
+      "Size": 4889
+    },
+    {
+      "Path": "resources/images/banner_ganaste_4tos.png",
+      "Checksum": "fNEkF5C02Nc=",
+      "Size": 4861
+    },
+    {
+      "Path": "resources/images/banner_ganaste_8vos.png",
+      "Checksum": "T8hwMO4N0gw=",
+      "Size": 4863
+    },
+    {
+      "Path": "resources/images/banner_ganaste_combate.png",
+      "Checksum": "hzRBonwcB4c=",
+      "Size": 4468
+    },
+    {
+      "Path": "resources/images/banner_ganaste_semifinal.png",
+      "Checksum": "014Jc6F4nAo=",
+      "Size": 4813
+    },
+    {
+      "Path": "resources/images/banner_moriste_top2.png",
+      "Checksum": "xgEIi7Qg2Xs=",
+      "Size": 4941
+    },
+    {
+      "Path": "resources/images/banner_moriste_top3.png",
+      "Checksum": "6+dDFxyuVe4=",
+      "Size": 4724
+    },
+    {
+      "Path": "resources/images/pantalla_campeon.png",
+      "Checksum": "H1ScOsQKJyY=",
+      "Size": 79998
+    },
+    {
+      "Path": "resources/images/pantalla_derrota.png",
+      "Checksum": "o8urQwYxofY=",
+      "Size": 36814
+    },
+    {
+      "Path": "resources/images/pantalla_muerte.png",
+      "Checksum": "RgThGYacW94=",
+      "Size": 33937
+    },
+    {
+      "Path": "resources/images/pantalla_ultimo_en_pie.png",
+      "Checksum": "RyLP6A55LDM=",
+      "Size": 67932
     },
     {
       "Path": "resources/images/Sun Rays2.png",
@@ -6291,6 +6411,21 @@
       "Path": "resources/items/cerbatana_torneo.png",
       "Checksum": "W4BrzDmcmWo=",
       "Size": 419
+    },
+    {
+      "Path": "resources/items/cofre_gacha_t1.png",
+      "Checksum": "9l3n21Sj25Q=",
+      "Size": 422
+    },
+    {
+      "Path": "resources/items/cofre_gacha_t2.png",
+      "Checksum": "7NpxLXbDwO8=",
+      "Size": 471
+    },
+    {
+      "Path": "resources/items/cofre_gacha_t3.png",
+      "Checksum": "YzjHrfDinps=",
+      "Size": 538
     },
     {
       "Path": "resources/items/emblema_victoria_bronce.png",
@@ -8276,6 +8411,56 @@
       "Path": "resources/sounds/foco_destructivo.wav",
       "Checksum": "JITosMcNNno=",
       "Size": 86480
+    },
+    {
+      "Path": "resources/sounds/gacha_01_comun.wav",
+      "Checksum": "PYnp4zhptb0=",
+      "Size": 141164
+    },
+    {
+      "Path": "resources/sounds/gacha_02_poco_comun.wav",
+      "Checksum": "rQIs6BH+C00=",
+      "Size": 141164
+    },
+    {
+      "Path": "resources/sounds/gacha_03_raro.wav",
+      "Checksum": "R/V7XEhqQJI=",
+      "Size": 141164
+    },
+    {
+      "Path": "resources/sounds/gacha_04_epico.wav",
+      "Checksum": "CrPq3OoVYxg=",
+      "Size": 141164
+    },
+    {
+      "Path": "resources/sounds/gacha_05_legendario.wav",
+      "Checksum": "BFp3xSP9WOE=",
+      "Size": 141164
+    },
+    {
+      "Path": "resources/sounds/gacha_06_mitico.wav",
+      "Checksum": "sEQw6arP56s=",
+      "Size": 176444
+    },
+    {
+      "Path": "resources/sounds/gacha_07_ancestral.wav",
+      "Checksum": "rN3i0iNJoRE=",
+      "Size": 211724
+    },
+    {
+      "Path": "resources/sounds/gacha_08_celestial.wav",
+      "Checksum": "47ZOo+TYX64=",
+      "Size": 247004
+    },
+    {
+      "Path": "resources/sounds/gacha_09_divino.wav",
+      "Checksum": "QQ5djhd59lY=",
+      "Size": 282284
+    },
+    {
+      "Path": "resources/sounds/gacha_10_inmortal.wav",
+      "Checksum": "TUKVdw+4+ow=",
+      "Size": 317564
     },
     {
       "Path": "resources/sounds/golpe_contundente.wav",
